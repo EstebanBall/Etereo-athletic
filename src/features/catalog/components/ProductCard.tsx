@@ -15,7 +15,7 @@ export const ProductCard = ({ product }: ProductCardProps) => {
       <Link href={`/product/${product.id}`}> {/* se crea el contenedor de la imagen con link para que la emagen sea completamente clickable y redirija a la pagina de detalle del producto. */}
         <div className="w-full h-48 bg-slate-100 rounded-lg flex items-center justify-center mb-4 cursor-pointer hover:opacity-90 transition-all">
           <img src={product.url} alt={product.name} className="w-full h-full object-cover" />
-        </div>
+        </div >
       </Link>
 
 
